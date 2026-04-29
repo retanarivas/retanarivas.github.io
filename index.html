@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angel Retana — Senior Fullstack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Nav -->
+  <nav>
+    <div class="nav-logo">
+      <span class="nav-logo-name">Angel Retana</span>
+      <span class="nav-logo-role">Senior Fullstack Developer</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#profiles">Profiles</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid-line"></div>
+
+    <div class="hero-content">
+      <h1>Angel Gabriel <em>Retana Rivas</em></h1>
+      <div class="hero-subtitle">Senior Fullstack Developer</div>
+      <p class="hero-sub">
+        Engineer with 7+ years of experience designing and building high-performance, scalable web applications across the full stack. Specialized in Java backend development with Spring Boot and Micronaut, microservices architecture, and event-driven systems powered by GCP (Dataflow, DataProc, Pub/Sub). Proficient in frontend technologies including Angular 16+ and React, with a solid command of TypeScript and modern component-driven design. Experienced with SQL and NoSQL databases, Elasticsearch, and Redis for high-traffic data access patterns. Committed to DevOps best practices through GitHub Actions, Docker, and CI/CD automation. Applies SDET-level quality standards using JUnit, Cucumber, and Selenium to ensure production-grade reliability. Proven track record delivering enterprise solutions for international clients across government, financial services, retail, and multinational corporations spanning Latin America, the Caribbean, and beyond.
+      </p>
+    </div>
+  </div>
+
+  <!-- Experience -->
+  <section id="experience" class="experience">
+    <div class="section-header reveal">
+      <span class="section-num">01</span>
+      <h2 class="section-title">Experience</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="exp-grid">
+
+      <div class="exp-item reveal">
+        <div>
+          <div class="exp-company">Tata Consultancy Services</div>
+          <div class="exp-role">Senior Java Backend Developer</div>
+          <ul class="exp-bullets">
+            <li>Engineered and maintained microservices for a retailer's search engine, optimizing search bar functionality and product result delivery.</li>
+            <li>Built scalable data pipelines with Apache Beam, GCP Dataflow, and DataProc to process and inject new data fields into the search ecosystem.</li>
+            <li>Architected GraphQL resolvers in the orchestration layer to aggregate data from multiple microservices for the frontend.</li>
+            <li>Automated CI/CD workflows via GitHub Actions managing full deployment lifecycle from dev to production.</li>
+            <li>Integrated Redis caching to reduce search latency and improve UX during high-traffic periods.</li>
+            <li>Ensured 100% code reliability with JUnit and BDD automation using Cucumber and Selenium.</li>
+          </ul>
+          <span class="exp-tag">Current role</span>
+        </div>
+        <div class="exp-period">04/2024 – Present</div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div>
+          <div class="exp-company">IBM</div>
+          <div class="exp-role">Senior Fullstack Developer</div>
+          <ul class="exp-bullets">
+            <li>Engineered Java-based backend services for CAPS used by government entities in Bermuda and the British Virgin Islands.</li>
+            <li>Designed a REST API in Node.js and DB2 to automate passenger registration and import/export tracking.</li>
+            <li>Led Agile delivery as Scrum Master, coordinating deployments to UAT via IBM WebSphere.</li>
+            <li>Developed frontend components with JSP and Servlets integrated with the backend architecture.</li>
+          </ul>
+        </div>
+        <div class="exp-period">05/2021 – 04/2024</div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div>
+          <div class="exp-company">IBM</div>
+          <div class="exp-role">Fullstack Developer</div>
+          <ul class="exp-bullets">
+            <li>Built budget-management features for a global food & beverage company using Angular 14, Node.js, and DB2.</li>
+            <li>Orchestrated a large-scale system migration for a financial services provider from legacy BPM to modern BAW architecture.</li>
+            <li>Built cross-country quote functionalities for 10 Latin American markets using AngularJS and Node.js.</li>
+            <li>Delivered end-to-end features using React (frontend) and Mocha/Chai (unit testing).</li>
+          </ul>
+        </div>
+        <div class="exp-period">03/2019 – 05/2021</div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div>
+          <div class="exp-company">IBM</div>
+          <div class="exp-role">Automation Testing Engineer</div>
+          <ul class="exp-bullets">
+            <li>Automated frontend validation with Nightwatch, Selenium, and JavaScript, reducing manual testing efforts.</li>
+            <li>Analyzed and reported software defects to maintain rigorous quality standards.</li>
+          </ul>
+        </div>
+        <div class="exp-period">12/2018 – 03/2019</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="section-header reveal">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Skills</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <div class="skill-group-label">Backend</div>
+        <div class="skill-pills">
+          <span class="pill">Java</span>
+          <span class="pill">Spring Boot</span>
+          <span class="pill">Micronaut</span>
+          <span class="pill">GraphQL</span>
+          <span class="pill">REST APIs</span>
+          <span class="pill">Microservices</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">Express.js</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-label">Frontend</div>
+        <div class="skill-pills">
+          <span class="pill">Angular 16+</span>
+          <span class="pill">React</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">JSP & Servlets</span>
+          <span class="pill">HTML5</span>
+          <span class="pill">CSS3</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-label">Cloud & DevOps</div>
+        <div class="skill-pills">
+          <span class="pill">GCP Dataflow</span>
+          <span class="pill">GCP DataProc</span>
+          <span class="pill">Pub/Sub</span>
+          <span class="pill">BigQuery</span>
+          <span class="pill">BigTable</span>
+          <span class="pill">IBM Cloud</span>
+          <span class="pill">Docker</span>
+          <span class="pill">GitHub Actions</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-label">Databases</div>
+        <div class="skill-pills">
+          <span class="pill">MySQL</span>
+          <span class="pill">DB2</span>
+          <span class="pill">Elasticsearch</span>
+          <span class="pill">Redis</span>
+          <span class="pill">SQL</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-label">Testing / SDET</div>
+        <div class="skill-pills">
+          <span class="pill">JUnit</span>
+          <span class="pill">Selenium</span>
+          <span class="pill">Cucumber</span>
+          <span class="pill">BDD</span>
+          <span class="pill">Nightwatch</span>
+          <span class="pill">Mocha/Chai</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-label">Data Engineering</div>
+        <div class="skill-pills">
+          <span class="pill">Apache Beam</span>
+          <span class="pill">Data Pipelines</span>
+          <span class="pill">Event-Driven</span>
+          <span class="pill">Agile / Scrum</span>
+          <span class="pill">WebSphere</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="certs">
+    <div class="section-header reveal">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Certifications</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card reveal" data-num="01">
+        <div class="cert-issuer">Oracle</div>
+        <div class="cert-name">Oracle Cloud Infrastructure 2023 Foundations Associate</div>
+      </div>
+      <div class="cert-card reveal" data-num="02">
+        <div class="cert-issuer">IBM</div>
+        <div class="cert-name">IBM Certified Advocate — Cloud v2</div>
+      </div>
+      <div class="cert-card reveal" data-num="03">
+        <div class="cert-issuer">GitHub</div>
+        <div class="cert-name">GitHub Copilot Certified</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profiles -->
+  <section id="profiles">
+    <div class="section-header reveal">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Profiles</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="profiles-grid reveal">
+      <a href="https://github.com/retanarivas" target="_blank" class="profile-btn">
+        <div class="profile-btn-logo">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+          </svg>
+        </div>
+        <div class="profile-btn-info">
+          <div class="profile-btn-name">GitHub</div>
+          <div class="profile-btn-handle">retanarivas</div>
+        </div>
+        <div class="profile-btn-arrow">↗</div>
+      </a>
+      <a href="https://credly.com/users/angel-retana/badges" target="_blank" class="profile-btn">
+        <div class="profile-btn-logo credly-logo">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 4.5a7.5 7.5 0 1 1 0 15 7.5 7.5 0 0 1 0-15zm0 2.25a5.25 5.25 0 1 0 0 10.5 5.25 5.25 0 0 0 0-10.5zm0 1.875a3.375 3.375 0 1 1 0 6.75 3.375 3.375 0 0 1 0-6.75z"/>
+          </svg>
+        </div>
+        <div class="profile-btn-info">
+          <div class="profile-btn-name">Credly</div>
+          <div class="profile-btn-handle">View all badges</div>
+        </div>
+        <div class="profile-btn-arrow">↗</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="contact-copy reveal">
+        <h2>Contact <em>Information</em></h2>
+        <p>Reach out through any of the channels listed below.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a href="mailto:retanarivas@hotmail.com" class="contact-link">
+          <div class="contact-link-icon">✉</div>
+          <div class="contact-link-text">
+            <div class="contact-link-label">Email</div>
+            <div class="contact-link-value">retanarivas@hotmail.com</div>
+          </div>
+          <span>↗</span>
+        </a>
+        <a href="tel:6771046903" class="contact-link">
+          <div class="contact-link-icon">☎</div>
+          <div class="contact-link-text">
+            <div class="contact-link-label">Phone</div>
+            <div class="contact-link-value">677 104 6903</div>
+          </div>
+          <span>↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/angelretanarivas/" target="_blank" class="contact-link">
+          <div class="contact-link-icon">in</div>
+          <div class="contact-link-text">
+            <div class="contact-link-label">LinkedIn</div>
+            <div class="contact-link-value">angelretanarivas</div>
+          </div>
+          <span>↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Angel Gabriel Retana Rivas</p>
+    <p>Computer Systems Engineering · Instituto Tecnológico de Durango</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
